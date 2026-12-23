@@ -40,7 +40,7 @@ services:
     container_name: watchtower
     environment:
       - TZ
-    image: nickfedor/watchtower:1.25
+    image: nickfedor/watchtower:1.26
     restart: always
     volumes:
       - "/var/run/docker.sock:/var/run/docker.sock:ro"
